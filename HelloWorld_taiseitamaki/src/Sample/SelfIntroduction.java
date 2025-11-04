@@ -4,7 +4,7 @@ public class SelfIntroduction {
 
 	public static void main(String[] args) {
 		String name = "玉木　大聖";
-		int age = 31;
+		int age = 25;
 		String hobby = "読書";
 
 		System.out.println("私の名前は" + name + "です。");
